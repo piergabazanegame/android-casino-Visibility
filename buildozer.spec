@@ -1,0 +1,18 @@
+[app]
+title = Android Casino
+package.name = virtualcasino
+package.domain = org.localgames
+source.dir = .
+source.include_exts = py,kv,png,jpg,atlas
+version = 1.0
+requirements = python3,kivy==2.3.1,sqlite3
+orientation = portrait
+fullscreen = 0
+android.api = 35
+android.minapi = 23
+android.ndk = 28c
+android.archs = arm64-v8a
+android.accept_sdk_license = True
+[buildozer]
+log_level = 2
+warn_on_root = 1
